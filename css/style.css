@@ -1,0 +1,7 @@
+/* Fichero de estilos generales */
+@import url('https://fonts.googleapis.com/css2?family=Glass+Antiqua&family=Metamorphous&family=Viaoda+Libre&display=swap');
+body{
+    margin: 0px;
+    font-family: Metamorphous, cursive;
+    font-size: 12px;
+}
